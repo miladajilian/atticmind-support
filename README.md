@@ -63,7 +63,7 @@ No. Speech recognition, title suggestions and QR scanning all run on your iPhone
 
 ## 🔒 Privacy
 
-See the [Privacy Policy](privacy-policy.md).
+See the [Privacy Policy](privacy-policy.md) (iPhone and iPad) and the [Android Privacy Policy](privacy-policy-android.md).
 
 ---
 
